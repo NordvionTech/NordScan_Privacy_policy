@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>NordScan Privacy Policy</title>
+<meta name="claude:search" content="Privacy policy for NordScan, an offline PDF scanner app for Android and iOS by Nordvion Tech of Helsinki, Finland. A diagram shows that documents stay on the phone and which connections are blocked. It lists permissions, language pack downloads, purchases, rights and contact details. Modern single page with a sticky contents list, light and dark mode.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{
+  --bg:#f3f7f5;--surface:#ffffff;--ink:#0f2a26;--muted:#4f6a64;
+  --line:#dbe7e2;--brand:#2b7a6b;--soft:#e3f1ec;--deep:#0f2f2a;--on-deep:#eaf5f1;
+  --no:#b93b33;--no-soft:#fbeceb;
+  --shadow:0 1px 2px rgba(15,42,38,.06),0 10px 28px rgba(15,42,38,.07);
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0a1815;--surface:#11251f;--ink:#e8f3ef;--muted:#9db8b0;
+  --line:#23433b;--brand:#6fcab4;--soft:#173630;--deep:#0d2a24;--on-deep:#eaf5f1;
+  --no:#ff8a80;--no-soft:#3a1f1d;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 28px rgba(0,0,0,.25);
+}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--brand)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+
+/* top bar */
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;align-items:center;gap:12px;height:60px}
+.mark{width:32px;height:32px;border-radius:9px;background:var(--brand);display:grid;place-items:center;flex:none}
+.mark svg{width:18px;height:18px}
+.bar b{font-size:1.05rem;letter-spacing:.2px}
+.bar span{color:var(--muted);font-size:.92rem;margin-left:auto}
+
+/* hero */
+.hero{padding:56px 0 28px}
+.hero h1{font-size:clamp(2rem,5.4vw,3.4rem);line-height:1.08;margin:0 0 16px;letter-spacing:-.02em;max-width:16ch}
+.hero p.lead{font-size:1.2rem;color:var(--muted);max-width:52ch;margin:0 0 22px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.88rem;color:var(--muted)}
+.chip b{color:var(--ink);font-weight:600}
+
+/* safety diagram */
+.safety{background:var(--deep);color:var(--on-deep);border-radius:24px;padding:28px 20px 20px;margin:28px 0;box-shadow:var(--shadow)}
+.safety h2{margin:0 0 4px;font-size:1.35rem;padding:0 8px}
+.safety p.sub{margin:0 0 8px;color:#a9cbc2;padding:0 8px;max-width:60ch}
+.safety svg{width:100%;height:auto;display:block}
+.legend{display:flex;flex-wrap:wrap;gap:18px;padding:6px 8px 0;font-size:.88rem;color:#a9cbc2}
+.legend i{display:inline-block;width:22px;height:0;border-top:3px dashed #ff8f86;vertical-align:middle;margin-right:8px}
+.legend i.ok{border-top:3px solid #6fcab4}
+
+/* at a glance */
+.glance{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:0 0 8px}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:var(--shadow)}
+.tile svg{width:38px;height:38px;margin-bottom:10px}
+.tile h3{margin:0 0 4px;font-size:1.05rem}
+.tile p{margin:0;color:var(--muted);font-size:.95rem;line-height:1.5}
+
+/* layout */
+.layout{display:grid;grid-template-columns:230px minmax(0,1fr);gap:48px;margin-top:40px;align-items:start}
+nav.toc{position:sticky;top:84px;font-size:.93rem}
+nav.toc b{display:block;margin-bottom:8px;color:var(--muted);font-weight:600}
+nav.toc a{display:block;padding:6px 10px;border-left:2px solid var(--line);color:var(--muted);text-decoration:none}
+nav.toc a:hover,nav.toc a:focus-visible{color:var(--ink);border-left-color:var(--brand);background:var(--soft);outline:none}
+article section{padding:8px 0 20px}
+article h2{font-size:1.5rem;line-height:1.25;margin:28px 0 10px;letter-spacing:-.01em}
+article h2 .n{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:10px;background:var(--soft);color:var(--brand);font-size:.95rem;margin-right:10px;vertical-align:2px}
+article p,article li{max-width:68ch}
+article ul{padding-left:1.2em}
+article li{margin:6px 0}
+.note{background:var(--soft);border-radius:14px;padding:14px 18px;margin:16px 0}
+
+/* permissions */
+.perms{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:14px 0}
+.perm{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px}
+.perm h3{margin:0 0 4px;font-size:1rem}
+.perm p{margin:0;color:var(--muted);font-size:.93rem;line-height:1.5}
+
+/* contact card */
+.contact{background:var(--deep);color:var(--on-deep);border-radius:22px;padding:26px;margin:18px 0;display:grid;gap:4px}
+.contact a{color:#8fe0cb;font-weight:600}
+.contact strong{font-size:1.15rem}
+
+footer{border-top:1px solid var(--line);margin-top:48px;padding:24px 0 48px;color:var(--muted);font-size:.9rem}
+
+@media (max-width:820px){
+  .layout{grid-template-columns:1fr;gap:0}
+  nav.toc{position:static;margin-bottom:12px;display:flex;flex-wrap:wrap;gap:6px}
+  nav.toc b{width:100%}
+  nav.toc a{border:1px solid var(--line);border-radius:999px;padding:5px 12px}
+  .bar span{display:none}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <div class="wrap">
+    <div class="mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/><path d="M10 13h5M10 17h5"/></svg>
+    </div>
+    <b>NordScan</b>
+    <span>Privacy Policy</span>
+  </div>
+</div>
+
+<div class="wrap">
+
+<header class="hero">
+  <h1>Your documents never leave your phone.</h1>
+  <p class="lead">NordScan works offline. There are no accounts, no ads and no analytics, and your files are never uploaded to us.</p>
+  <div class="chips">
+    <span class="chip"><b>Effective</b> 24 December 2026</span>
+    <span class="chip"><b>Publisher</b> Nordvion Tech, Helsinki</span>
+    <span class="chip"><b>App</b> eu.nordviontech.nordscan</span>
+  </div>
+</header>
+
+<!-- Data safety visual -->
+<section class="safety" aria-labelledby="safety-title">
+  <h2 id="safety-title">Where your data goes</h2>
+  <p class="sub">Everything you scan, read, sign or convert stays inside the app on your phone. These connections do not exist.</p>
+  <svg viewBox="0 0 760 380" role="img" aria-label="Diagram: your documents stay on the phone in the centre. Connections to cloud servers, advertisers and analytics are blocked. Only language pack downloads and store purchase status pass through.">
+    <!-- blocked: left -->
+    <g font-family="system-ui,Segoe UI,Roboto,sans-serif" font-size="15">
+      <g>
+        <rect x="14" y="30" width="170" height="64" rx="14" fill="#1b3f38" stroke="#2f5d54"/>
+        <path d="M58 70h44a10 10 0 0 0 1-20 14 14 0 0 0-27-3 12 12 0 0 0-18 23z" fill="none" stroke="#a9cbc2" stroke-width="2" transform="translate(-10 -4) scale(.9)"/>
+        <text x="100" y="56" fill="#eaf5f1" font-weight="600">Cloud servers</text>
+        <text x="100" y="77" fill="#a9cbc2" font-size="13">no uploads</text>
+      </g>
+      <g>
+        <rect x="14" y="158" width="170" height="64" rx="14" fill="#1b3f38" stroke="#2f5d54"/>
+        <path d="M40 186l20-8v26l-20-8zM60 178l16-6v38l-16-6" fill="none" stroke="#a9cbc2" stroke-width="2" stroke-linejoin="round"/>
+        <text x="100" y="184" fill="#eaf5f1" font-weight="600">Advertisers</text>
+        <text x="100" y="205" fill="#a9cbc2" font-size="13">no ads, no ad ID</text>
+      </g>
+      <g>
+        <rect x="14" y="286" width="170" height="64" rx="14" fill="#1b3f38" stroke="#2f5d54"/>
+        <path d="M38 332v-14M50 332v-24M62 332v-18" stroke="#a9cbc2" stroke-width="5" stroke-linecap="round"/>
+        <text x="100" y="312" fill="#eaf5f1" font-weight="600">Analytics</text>
+        <text x="100" y="333" fill="#a9cbc2" font-size="13">no tracking</text>
+      </g>
+    </g>
+    <!-- dashed blocked lines with cross -->
+    <g stroke="#ff8f86" stroke-width="3" stroke-dasharray="7 7" stroke-linecap="round" fill="none">
+      <path d="M184 62H262"/><path d="M184 190H262"/><path d="M184 318H262"/>
+    </g>
+    <g stroke="#ff8f86" stroke-width="4" stroke-linecap="round">
+      <path d="M216 52l16 20M232 52l-16 20"/>
+      <path d="M216 180l16 20M232 180l-16 20"/>
+      <path d="M216 308l16 20M232 308l-16 20"/>
+    </g>
+
+    <!-- phone -->
+    <g>
+      <rect x="262" y="20" width="236" height="340" rx="36" fill="#153a33" stroke="#6fcab4" stroke-width="3"/>
+      <rect x="276" y="44" width="208" height="292" rx="22" fill="#0d2a24"/>
+      <rect x="350" y="28" width="60" height="8" rx="4" fill="#2f5d54"/>
+      <!-- shield with lock -->
+      <path d="M380 70l44 16v34c0 28-19 46-44 56-25-10-44-28-44-56V86z" fill="#1f5a4e" stroke="#6fcab4" stroke-width="3"/>
+      <rect x="366" y="112" width="28" height="22" rx="5" fill="#6fcab4"/>
+      <path d="M371 112v-6a9 9 0 0 1 18 0v6" fill="none" stroke="#6fcab4" stroke-width="4"/>
+      <circle cx="380" cy="123" r="3" fill="#0d2a24"/>
+      <!-- documents -->
+      <g fill="#eaf5f1">
+        <rect x="302" y="204" width="48" height="62" rx="6"/>
+        <rect x="356" y="204" width="48" height="62" rx="6"/>
+        <rect x="410" y="204" width="48" height="62" rx="6"/>
+      </g>
+      <g stroke="#5b8d83" stroke-width="3" stroke-linecap="round">
+        <path d="M310 218h32M310 228h32M310 238h20"/>
+        <path d="M364 218h32M364 228h32M364 238h20"/>
+        <path d="M418 218h32M418 228h32M418 238h20"/>
+      </g>
+      <text x="380" y="300" text-anchor="middle" fill="#eaf5f1" font-family="system-ui,Segoe UI,Roboto,sans-serif" font-size="16" font-weight="700">Stored on this phone</text>
+      <text x="380" y="320" text-anchor="middle" fill="#a9cbc2" font-family="system-ui,Segoe UI,Roboto,sans-serif" font-size="12.5">scans · text · signatures · vault · PIN</text>
+    </g>
+
+    <!-- allowed: right -->
+    <g stroke="#6fcab4" stroke-width="3" stroke-linecap="round" fill="none">
+      <path d="M498 110H576"/><path d="M498 270H576"/>
+    </g>
+    <g fill="#6fcab4"><path d="M566 102l14 8-14 8zM508 262l-14 8 14 8z"/></g>
+    <g font-family="system-ui,Segoe UI,Roboto,sans-serif" font-size="15">
+      <g>
+        <rect x="580" y="70" width="170" height="80" rx="14" fill="#1b3f38" stroke="#6fcab4"/>
+        <text x="596" y="98" fill="#eaf5f1" font-weight="600">Language packs</text>
+        <text x="596" y="119" fill="#a9cbc2" font-size="13">download only, once</text>
+        <text x="596" y="137" fill="#a9cbc2" font-size="13">your text is not sent</text>
+      </g>
+      <g>
+        <rect x="580" y="230" width="170" height="80" rx="14" fill="#1b3f38" stroke="#6fcab4"/>
+        <text x="596" y="258" fill="#eaf5f1" font-weight="600">Google Play / App Store</text>
+        <text x="596" y="279" fill="#a9cbc2" font-size="13">plan status and updates</text>
+        <text x="596" y="297" fill="#a9cbc2" font-size="13">no files, no card data</text>
+      </g>
+    </g>
+  </svg>
+  <div class="legend">
+    <span><i></i>Blocked: never happens</span>
+    <span><i class="ok"></i>Allowed: limited, and never your documents</span>
+  </div>
+</section>
+
+<!-- at a glance -->
+<div class="glance">
+  <div class="tile">
+    <svg viewBox="0 0 40 40" fill="none" stroke="var(--brand)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="20" cy="14" r="6"/><path d="M8 33c1-7 6-10 12-10s11 3 12 10"/><path d="M6 6l28 28" stroke="var(--no)"/></svg>
+    <h3>No account</h3>
+    <p>No sign-up, no email, no profile. You open the app and use it.</p>
+  </div>
+  <div class="tile">
+    <svg viewBox="0 0 40 40" fill="none" stroke="var(--brand)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 17l16-7v20L8 23z"/><path d="M24 13l7-3v20l-7-3"/><path d="M6 6l28 28" stroke="var(--no)"/></svg>
+    <h3>No ads</h3>
+    <p>No advertising, no advertising ID, nothing sold or shared.</p>
+  </div>
+  <div class="tile">
+    <svg viewBox="0 0 40 40" fill="none" stroke="var(--brand)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 32V20M20 32V10M30 32V16"/><path d="M6 6l28 28" stroke="var(--no)"/></svg>
+    <h3>No tracking</h3>
+    <p>No analytics or crash-reporting services watching how you use it.</p>
+  </div>
+  <div class="tile">
+    <svg viewBox="0 0 40 40" fill="none" stroke="var(--brand)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="18" width="22" height="16" rx="4"/><path d="M14 18v-4a6 6 0 0 1 12 0v4"/><circle cx="20" cy="26" r="2"/></svg>
+    <h3>Private vault</h3>
+    <p>Lock files behind a PIN or fingerprint. They are stored encrypted on the phone.</p>
+  </div>
+</div>
+
+<div class="layout">
+
+<nav class="toc" aria-label="Contents">
+  <b>On this page</b>
+  <a href="#who">Who we are</a>
+  <a href="#data">What stays on your phone</a>
+  <a href="#permissions">Permissions</a>
+  <a href="#internet">Internet use</a>
+  <a href="#purchases">Purchases</a>
+  <a href="#sharing">Sharing your files</a>
+  <a href="#security">Security</a>
+  <a href="#children">Children</a>
+  <a href="#rights">Your rights</a>
+  <a href="#changes">Changes</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<article>
+
+<section id="who">
+<h2><span class="n">1</span>Who we are</h2>
+<p>NordScan is a PDF scanner and document tool published by <strong>Nordvion Tech</strong>, Haartmaninkatu 4, Building 14, Terkko Health Hub, 00290 Helsinki, Finland ("we", "us"). This policy explains what information the app uses and what happens to it. It applies to NordScan on Android and iOS and is effective from 24 December 2026.</p>
+</section>
+
+<section id="data">
+<h2><span class="n">2</span>What stays on your phone</h2>
+<p>NordScan is built to work offline. The following is created and kept only on your device:</p>
+<ul>
+<li>Scans, photos, PDFs, converted files and the folders you make.</li>
+<li>Text found in your documents (text recognition), translations, and text you listen to with read aloud.</li>
+<li>Your signatures, watermark presets and app settings (look, colour theme, language).</li>
+<li>Your PIN or biometric lock setting and the contents of the private vault.</li>
+<li>Usage counters the app keeps so it can apply the free plan limits, for example how many PDFs you made today.</li>
+</ul>
+<p>We do not receive any of this. We do not collect your name, email address, phone number, location, contacts or advertising ID. The app has no sign-up and no account.</p>
+<div class="note"><strong>We do not use analytics, advertising or tracking tools, and we do not sell or share personal information.</strong></div>
+</section>
+
+<section id="permissions">
+<h2><span class="n">3</span>Permissions the app asks for</h2>
+<div class="perms">
+  <div class="perm"><h3>Camera</h3><p>To scan documents, ID cards and text. Pictures are processed on your phone.</p></div>
+  <div class="perm"><h3>Photos, media and files</h3><p>Only when you pick a picture or PDF to import, or save and export a file.</p></div>
+  <div class="perm"><h3>Biometrics / screen lock</h3><p>Only if you turn on the app lock. The phone checks your fingerprint or face; the app never sees it.</p></div>
+  <div class="perm"><h3>Internet</h3><p>To download a translation language pack and to use Google Play (sections 4 and 5).</p></div>
+</div>
+<p>You can turn any permission off in your phone settings. The features that need it will stop working, but the rest of the app keeps working.</p>
+</section>
+
+<section id="internet">
+<h2><span class="n">4</span>Internet use</h2>
+<p>Your documents and text never leave your phone. The app uses the internet only for:</p>
+<ul>
+<li><strong>Language packs.</strong> Translation runs on your device. When you pick a language you have not used before, the app downloads that language pack once (through Google ML Kit). The request only names the language; your text is not sent. After that, translation works offline.</li>
+<li><strong>Google Play services.</strong> Purchases, subscription status, update checks and the in-app rating window use Google Play (section 5).</li>
+</ul>
+<p>Text recognition and read aloud run on your device. Read aloud uses the speech engine installed on your phone.</p>
+</section>
+
+<section id="purchases">
+<h2><span class="n">5</span>Purchases and Google Play</h2>
+<p>NordScan has a free plan and a Pro plan (monthly, yearly or one-time). Payment is handled entirely by Google Play or the Apple App Store. We never see or store your card or payment details. The app only asks the store which plan you own, so it can unlock Pro features or apply the free limits.</p>
+<p>The app may also ask Google Play whether an update is available and may show the Google Play rating window. These are provided by Google and covered by <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. Apple's equivalents are covered by Apple's privacy policy.</p>
+</section>
+
+<section id="sharing">
+<h2><span class="n">6</span>Sharing your files</h2>
+<p>A file leaves your phone only when you choose to share, print or export it, using your phone's share sheet or print service. Who receives it is your choice, and their own privacy rules then apply. A PDF made with the free plan may carry the small NordScan sticker.</p>
+</section>
+
+<section id="security">
+<h2><span class="n">7</span>Security and the private vault</h2>
+<ul>
+<li>Files are stored in the app's private storage on your phone, which other apps cannot normally read.</li>
+<li>The private vault keeps files encrypted. The PIN is kept in your phone's secure storage (Android Keystore or iOS Keychain).</li>
+<li>If you forget your PIN, we cannot recover it or your vault, because we do not have a copy.</li>
+<li>Keep your phone updated and locked. Backups made by your phone or your Google or Apple account are under your control, not ours.</li>
+</ul>
+</section>
+
+<section id="children">
+<h2><span class="n">8</span>Children</h2>
+<p>NordScan is a general-purpose tool and is not directed at children under 13. Because we collect no personal information, we hold no data about children. If you are a parent and have a concern, contact us (section 11).</p>
+</section>
+
+<section id="rights">
+<h2><span class="n">9</span>Your choices and rights</h2>
+<ul>
+<li><strong>Delete your data:</strong> delete files inside the app, or uninstall the app. Uninstalling removes everything the app stored on your phone.</li>
+<li><strong>Access and export:</strong> you can open, share or export all your files at any time.</li>
+<li><strong>Privacy law rights:</strong> if you are in the European Economic Area, the UK or another region with privacy laws such as the GDPR, you have rights to access, correct and delete personal data. Because we hold none of your personal data, there is nothing for us to hand over or delete, but you are welcome to contact us with any question. You may also contact your local data protection authority; in Finland this is the Office of the Data Protection Ombudsman (tietosuoja.fi).</li>
+</ul>
+</section>
+
+<section id="changes">
+<h2><span class="n">10</span>Changes to this policy</h2>
+<p>If the app changes in a way that affects your privacy, we will update this page and the effective date. Material changes will also be shown in the app or in the store listing.</p>
+</section>
+
+<section id="contact">
+<h2><span class="n">11</span>Contact</h2>
+<div class="contact">
+  <strong>Nordvion Tech</strong>
+  <span>Haartmaninkatu 4, Building 14, Terkko Health Hub</span>
+  <span>00290 Helsinki, Finland</span>
+  <span>Email: <a href="mailto:hello@nordviontech.eu">hello@nordviontech.eu</a></span>
+  <span>Web: <a href="https://nordviontech.eu/">nordviontech.eu</a></span>
+</div>
+</section>
+
+</article>
+</div>
+
+<footer>
+  NordScan is a product of Nordvion Tech. This page describes the app as of 24 December 2026.
+</footer>
+
+</div>
+</body>
+</html>
