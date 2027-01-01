@@ -121,83 +121,75 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding:24px 0 48px;colo
 <section class="safety" aria-labelledby="safety-title">
   <h2 id="safety-title">Where your data goes</h2>
   <p class="sub">Everything you scan, read, sign or convert stays inside the app on your phone. These connections do not exist.</p>
-  <svg viewBox="0 0 760 380" role="img" aria-label="Diagram: your documents stay on the phone in the centre. Connections to cloud servers, advertisers and analytics are blocked. Only language pack downloads and store purchase status pass through.">
-    <!-- blocked: left -->
-    <g font-family="system-ui,Segoe UI,Roboto,sans-serif" font-size="15">
-      <g>
-        <rect x="14" y="30" width="170" height="64" rx="14" fill="#1b3f38" stroke="#2f5d54"/>
-        <path d="M58 70h44a10 10 0 0 0 1-20 14 14 0 0 0-27-3 12 12 0 0 0-18 23z" fill="none" stroke="#a9cbc2" stroke-width="2" transform="translate(-10 -4) scale(.9)"/>
-        <text x="100" y="56" fill="#eaf5f1" font-weight="600">Cloud servers</text>
-        <text x="100" y="77" fill="#a9cbc2" font-size="13">no uploads</text>
-      </g>
-      <g>
-        <rect x="14" y="158" width="170" height="64" rx="14" fill="#1b3f38" stroke="#2f5d54"/>
-        <path d="M40 186l20-8v26l-20-8zM60 178l16-6v38l-16-6" fill="none" stroke="#a9cbc2" stroke-width="2" stroke-linejoin="round"/>
-        <text x="100" y="184" fill="#eaf5f1" font-weight="600">Advertisers</text>
-        <text x="100" y="205" fill="#a9cbc2" font-size="13">no ads, no ad ID</text>
-      </g>
-      <g>
-        <rect x="14" y="286" width="170" height="64" rx="14" fill="#1b3f38" stroke="#2f5d54"/>
-        <path d="M38 332v-14M50 332v-24M62 332v-18" stroke="#a9cbc2" stroke-width="5" stroke-linecap="round"/>
-        <text x="100" y="312" fill="#eaf5f1" font-weight="600">Analytics</text>
-        <text x="100" y="333" fill="#a9cbc2" font-size="13">no tracking</text>
-      </g>
-    </g>
-    <!-- dashed blocked lines with cross -->
-    <g stroke="#ff8f86" stroke-width="3" stroke-dasharray="7 7" stroke-linecap="round" fill="none">
-      <path d="M184 62H262"/><path d="M184 190H262"/><path d="M184 318H262"/>
-    </g>
-    <g stroke="#ff8f86" stroke-width="4" stroke-linecap="round">
-      <path d="M216 52l16 20M232 52l-16 20"/>
-      <path d="M216 180l16 20M232 180l-16 20"/>
-      <path d="M216 308l16 20M232 308l-16 20"/>
-    </g>
-
-    <!-- phone -->
-    <g>
-      <rect x="262" y="20" width="236" height="340" rx="36" fill="#153a33" stroke="#6fcab4" stroke-width="3"/>
-      <rect x="276" y="44" width="208" height="292" rx="22" fill="#0d2a24"/>
-      <rect x="350" y="28" width="60" height="8" rx="4" fill="#2f5d54"/>
-      <!-- shield with lock -->
-      <path d="M380 70l44 16v34c0 28-19 46-44 56-25-10-44-28-44-56V86z" fill="#1f5a4e" stroke="#6fcab4" stroke-width="3"/>
-      <rect x="366" y="112" width="28" height="22" rx="5" fill="#6fcab4"/>
-      <path d="M371 112v-6a9 9 0 0 1 18 0v6" fill="none" stroke="#6fcab4" stroke-width="4"/>
-      <circle cx="380" cy="123" r="3" fill="#0d2a24"/>
-      <!-- documents -->
-      <g fill="#eaf5f1">
-        <rect x="302" y="204" width="48" height="62" rx="6"/>
-        <rect x="356" y="204" width="48" height="62" rx="6"/>
-        <rect x="410" y="204" width="48" height="62" rx="6"/>
-      </g>
-      <g stroke="#5b8d83" stroke-width="3" stroke-linecap="round">
-        <path d="M310 218h32M310 228h32M310 238h20"/>
-        <path d="M364 218h32M364 228h32M364 238h20"/>
-        <path d="M418 218h32M418 228h32M418 238h20"/>
-      </g>
-      <text x="380" y="300" text-anchor="middle" fill="#eaf5f1" font-family="system-ui,Segoe UI,Roboto,sans-serif" font-size="16" font-weight="700">Stored on this phone</text>
-      <text x="380" y="320" text-anchor="middle" fill="#a9cbc2" font-family="system-ui,Segoe UI,Roboto,sans-serif" font-size="12.5">scans · text · signatures · vault · PIN</text>
-    </g>
-
-    <!-- allowed: right -->
-    <g stroke="#6fcab4" stroke-width="3" stroke-linecap="round" fill="none">
-      <path d="M498 110H576"/><path d="M498 270H576"/>
-    </g>
-    <g fill="#6fcab4"><path d="M566 102l14 8-14 8zM508 262l-14 8 14 8z"/></g>
-    <g font-family="system-ui,Segoe UI,Roboto,sans-serif" font-size="15">
-      <g>
-        <rect x="580" y="70" width="170" height="80" rx="14" fill="#1b3f38" stroke="#6fcab4"/>
-        <text x="596" y="98" fill="#eaf5f1" font-weight="600">Language packs</text>
-        <text x="596" y="119" fill="#a9cbc2" font-size="13">download only, once</text>
-        <text x="596" y="137" fill="#a9cbc2" font-size="13">your text is not sent</text>
-      </g>
-      <g>
-        <rect x="580" y="230" width="170" height="80" rx="14" fill="#1b3f38" stroke="#6fcab4"/>
-        <text x="596" y="258" fill="#eaf5f1" font-weight="600">Google Play / App Store</text>
-        <text x="596" y="279" fill="#a9cbc2" font-size="13">plan status and updates</text>
-        <text x="596" y="297" fill="#a9cbc2" font-size="13">no files, no card data</text>
-      </g>
-    </g>
-  </svg>
+  <svg viewBox="0 0 800 380" role="img" aria-label="Diagram: your documents stay on the phone in the centre. Connections to cloud servers, advertisers and analytics are blocked. Only language pack downloads and store purchase status come in.">
+<g font-family="system-ui,Segoe UI,Roboto,sans-serif">
+  <g>
+    <rect x="10" y="30" width="200" height="64" rx="14" fill="#1b3f38" stroke="#2f5d54"/>
+    <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z" transform="translate(26 44) scale(1.6)" fill="none" stroke="#a9cbc2" stroke-width="1.5" stroke-linejoin="round"/>
+    <text x="84" y="57" fill="#eaf5f1" font-size="15" font-weight="600">Cloud servers</text>
+    <text x="84" y="78" fill="#a9cbc2" font-size="13">no uploads</text>
+  </g>
+  <g>
+    <rect x="10" y="158" width="200" height="64" rx="14" fill="#1b3f38" stroke="#2f5d54"/>
+    <path d="M30 187l18-7v22l-18-7zM48 180l14-5v32l-14-5" fill="none" stroke="#a9cbc2" stroke-width="2" stroke-linejoin="round"/>
+    <text x="84" y="185" fill="#eaf5f1" font-size="15" font-weight="600">Advertisers</text>
+    <text x="84" y="206" fill="#a9cbc2" font-size="13">no ads, no ad ID</text>
+  </g>
+  <g>
+    <rect x="10" y="286" width="200" height="64" rx="14" fill="#1b3f38" stroke="#2f5d54"/>
+    <path d="M30 333v-14M42 333v-24M54 333v-18" stroke="#a9cbc2" stroke-width="5" stroke-linecap="round"/>
+    <text x="84" y="313" fill="#eaf5f1" font-size="15" font-weight="600">Analytics</text>
+    <text x="84" y="334" fill="#a9cbc2" font-size="13">no tracking</text>
+  </g>
+</g>
+<g stroke="#ff8f86" stroke-width="3" stroke-dasharray="7 7" stroke-linecap="round" fill="none">
+  <path d="M210 62H282"/><path d="M210 190H282"/><path d="M210 318H282"/>
+</g>
+<g stroke="#ff8f86" stroke-width="4" stroke-linecap="round">
+  <path d="M238 52l16 20M254 52l-16 20"/>
+  <path d="M238 180l16 20M254 180l-16 20"/>
+  <path d="M238 308l16 20M254 308l-16 20"/>
+</g>
+<g transform="translate(20 0)">
+  <rect x="262" y="20" width="236" height="340" rx="36" fill="#153a33" stroke="#6fcab4" stroke-width="3"/>
+  <rect x="276" y="44" width="208" height="292" rx="22" fill="#0d2a24"/>
+  <rect x="350" y="28" width="60" height="8" rx="4" fill="#2f5d54"/>
+  <path d="M380 70l44 16v34c0 28-19 46-44 56-25-10-44-28-44-56V86z" fill="#1f5a4e" stroke="#6fcab4" stroke-width="3"/>
+  <rect x="366" y="112" width="28" height="22" rx="5" fill="#6fcab4"/>
+  <path d="M371 112v-6a9 9 0 0 1 18 0v6" fill="none" stroke="#6fcab4" stroke-width="4"/>
+  <circle cx="380" cy="123" r="3" fill="#0d2a24"/>
+  <g fill="#eaf5f1">
+    <rect x="302" y="204" width="48" height="62" rx="6"/>
+    <rect x="356" y="204" width="48" height="62" rx="6"/>
+    <rect x="410" y="204" width="48" height="62" rx="6"/>
+  </g>
+  <g stroke="#5b8d83" stroke-width="3" stroke-linecap="round">
+    <path d="M310 218h32M310 228h32M310 238h20"/>
+    <path d="M364 218h32M364 228h32M364 238h20"/>
+    <path d="M418 218h32M418 228h32M418 238h20"/>
+  </g>
+  <text x="380" y="298" text-anchor="middle" fill="#eaf5f1" font-family="system-ui,Segoe UI,Roboto,sans-serif" font-size="16" font-weight="700">Stored on this phone</text>
+  <text x="380" y="320" text-anchor="middle" fill="#a9cbc2" font-family="system-ui,Segoe UI,Roboto,sans-serif" font-size="12">scans, text, signatures, vault, PIN</text>
+</g>
+<g stroke="#6fcab4" stroke-width="3" stroke-linecap="round" fill="none">
+  <path d="M586 110H536"/><path d="M586 270H536"/>
+</g>
+<g fill="#6fcab4"><path d="M520 110l16-9v18zM520 270l16-9v18z"/></g>
+<g font-family="system-ui,Segoe UI,Roboto,sans-serif">
+  <g>
+    <rect x="590" y="66" width="200" height="88" rx="14" fill="#1b3f38" stroke="#6fcab4"/>
+    <text x="606" y="95" fill="#eaf5f1" font-size="15" font-weight="600">Language packs</text>
+    <text x="606" y="116" fill="#a9cbc2" font-size="13">downloaded once</text>
+    <text x="606" y="136" fill="#a9cbc2" font-size="13">your text is not sent</text>
+  </g>
+  <g>
+    <rect x="590" y="226" width="200" height="88" rx="14" fill="#1b3f38" stroke="#6fcab4"/>
+    <text x="606" y="255" fill="#eaf5f1" font-size="14" font-weight="600">Google Play / App Store</text>
+    <text x="606" y="276" fill="#a9cbc2" font-size="13">plan status, updates</text>
+    <text x="606" y="296" fill="#a9cbc2" font-size="13">no files, no card data</text>
+  </g>
+</g>
+</svg>
   <div class="legend">
     <span><i></i>Blocked: never happens</span>
     <span><i class="ok"></i>Allowed: limited, and never your documents</span>
